@@ -1,0 +1,6 @@
+-gestion des ecoles client
+-gestion des abonnements des parents par ecole
+-gestion des utilisateurs admin dans chaque ecole
+-gestion des moyens de paiements par pays/ecole
+-gestion des notifications par pays/ecole
+-gestion des rapports par pays/ecole
